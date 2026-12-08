@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "example-go-mcp": {
+      "command": "go",
+      "args": [
+        "run",
+        "github.com/yourname/your-mcp-tool@latest"
+      ],
+      "env": {
+        "YOUR_API_KEY": "${YOUR_API_KEY}"
+      }
+    },
+    "example-local-exception": {
+      "command": "./.agents/shared/tools/private-tool.sh",
+      "args": []
+    }
+  }
+}
